@@ -1,0 +1,13 @@
+{
+  "scripts":{
+    "start":"vite"
+  },
+  "name": "tailwindcss",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "postcss.config.js"
+  
+}
